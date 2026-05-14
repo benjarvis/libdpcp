@@ -32,6 +32,7 @@
 #ifndef SRC_DCMD_LINUX_ACTION_H_
 #define SRC_DCMD_LINUX_ACTION_H_
 
+#include <cstdint>
 #include <memory>
 
 #include "dcmd/base/base_action.h"
